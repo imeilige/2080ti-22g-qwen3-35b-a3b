@@ -1,0 +1,6 @@
+.DS_Store
+*.gguf
+weights/
+*.log
+__pycache__/
+.venv/
